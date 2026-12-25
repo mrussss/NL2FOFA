@@ -1,0 +1,11 @@
+data/
+outputs/
+*.docx
+*.json
+*.zip
+.env*
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+!examples/答案草稿.json
